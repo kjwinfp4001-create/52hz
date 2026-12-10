@@ -7,7 +7,7 @@
   var CONFIG = {
     version: "v1.0",                                   // 버전 표기 (자리)
     files: {
-      win: { file: "https://github.com/kjwinfp4001-create/52hz--/releases/download/V1.0/52hz.zip", name: "52hz.zip", size: "27.7 MB" }
+      win: { file: "https://github.com/kjwinfp4001-create/52hz--/releases/download/V1.0/52hz.zip", name: "52hz.zip", size: "28.3 MB" }
     },
     repo: "kjwinfp4001-create/52hz--",
     creator: "김지원",                             // 푸터 제작자 (자리)
