@@ -806,7 +806,7 @@
     $("#meta-size").textContent = txt; $("#size-win").textContent = txt;
     $("#meta-size-wrap").hidden = !txt; $("#size-sep").hidden = !txt;
   }
-  function fmtSize(b) { return (b / 1e6).toFixed(1) + " MB"; }
+  function fmtSize(b) { return (b / 1048576).toFixed(1) + " MB"; }
 
   function initCount() {
     var wrap = $("#meta-count-wrap"), out = $("#meta-count");
